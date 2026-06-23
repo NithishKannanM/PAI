@@ -129,14 +129,14 @@ FastAPI Backend
    └── /api/models  → configure LLM provider
         │
    ┌────┴────────────────────────────────┐
-   │  RAG Pipeline                        │
+   │  RAG Pipeline                       │
    │  sentence-transformers (local emb.) │
    │  FAISS vector store (per project)   │
    │  LangChain text splitter            │
-   └────────────────────────────────────┘
+   └─────────────────────────────────────┘
         │
    ┌────┴──────────────────────┐
-   │  Knowledge Extraction      │
+   │  Knowledge Extraction     │
    │  LLM → structured JSON    │
    │  → decisions.md           │
    │  → tasks.md               │
